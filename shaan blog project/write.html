@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Write New Recipe</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <h1>🍳 Chef Recipes</h1>
+    <a href="index.html">Home</a>
+  </nav>
+
+  <div class="form-container">
+    <h2>Write a New Recipe</h2>
+    <input type="text" id="title" placeholder="Recipe Title" />
+    <textarea id="description" placeholder="Short Description"></textarea>
+    <textarea id="fullRecipe" placeholder="Full Recipe Details"></textarea>
+    <button onclick="submitRecipe()">Submit</button>
+  </div>
+
+  <script src="js/data.js"></script>
+</body>
+</html>

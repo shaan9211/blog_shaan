@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Details</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <h1>🍳 Chef Recipes</h1>
+    <a href="index.html">Home</a>
+  </nav>
+  <div id="recipeDetail" class="detail-container"></div>
+
+  <script src="js/data.js"></script>
+  <script>
+    const recipe = JSON.parse(localStorage.getItem("selectedRecipe"));
+    const container = document.getElementById("recipeDetail");
+
+    if (recipe) {
+      container.innerHTML = `
+        <h2>${recipe.title}</h2>
+        <p><strong>Date:</strong> ${recipe.date}</p>
+        <p><strong>Description:</strong> ${recipe.description}</p>
+        <p><strong>Full Recipe:</strong></p>
+        <p>${recipe.full}</p>
+      `;
+    } else {
+      container.innerHTML = "<p>Recipe not found.</p>";
+    }
+  </script>
+</body>
+</html>
